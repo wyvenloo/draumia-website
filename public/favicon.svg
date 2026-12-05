@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">DRAUMIA</title>
+  <rect width="256" height="256" fill="#fff"/>
+  <g transform="translate(40.64 8) scale(.48)" fill="none" stroke="#171717" stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M92 125V375"/>
+    <path d="M130 125C221 125 272 172 272 238"/>
+    <path d="M272 262C272 328 221 375 130 375"/>
+  </g>
+</svg>

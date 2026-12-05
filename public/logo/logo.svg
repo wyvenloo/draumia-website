@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="1600"
+  height="500"
+  viewBox="0 0 1600 500"
+  fill="none"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">DRAUMIA Compact V3 Wordmark</title>
+
+  <desc id="desc">
+    Custom compact luxury wordmark for DRAUMIA with open terminals,
+    optical spacing, and distinctive geometric letter details.
+  </desc>
+
+  <g
+    stroke="currentColor"
+    stroke-width="11"
+    stroke-linecap="butt"
+    stroke-linejoin="miter"
+    color="#171717"
+  >
+    <!-- D：右侧断口形成识别特征 -->
+    <path d="M92 125V375"/>
+    <path d="M130 125C221 125 272 172 272 238"/>
+    <path d="M272 262C272 328 221 375 130 375"/>
+
+    <!-- R：开放式字腔与外扫腿部 -->
+    <path d="M305 125V375"/>
+    <path d="M343 125C425 125 470 164 470 216"/>
+    <path d="M470 236C470 278 427 304 343 304"/>
+    <path d="M404 304C442 325 477 349 510 375"/>
+
+    <!-- A：开放尖顶与偏高短横杠 -->
+    <path d="M536 375L611 125"/>
+    <path d="M626 125L701 375"/>
+    <path d="M570 282H668"/>
+
+    <!-- U：窄肩、深弧形底部 -->
+    <path
+      d="
+        M732 125
+        V286
+        C732 347 770 379 824 379
+        C878 379 916 347 916 286
+        V125
+      "
+    />
+
+    <!-- M：悬空内部斜线 -->
+    <path d="M954 375V125"/>
+    <path d="M970 131L1048 301"/>
+    <path d="M1048 301L1126 131"/>
+    <path d="M1142 125V375"/>
+
+    <!-- I：微型上下端帽 -->
+    <path d="M1182 125H1234"/>
+    <path d="M1208 125V375"/>
+    <path d="M1182 375H1234"/>
+
+    <!-- A：重复开放尖顶设计 -->
+    <path d="M1261 375L1336 125"/>
+    <path d="M1351 125L1426 375"/>
+    <path d="M1295 282H1393"/>
+  </g>
+</svg>
+    

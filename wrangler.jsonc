@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "draumia-website",
+  "main": "worker/index.mjs",
+  "compatibility_date": "2026-08-17",
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "vars": {
+    "SITE_BLOCKED": "true",
+    "CONTACT_FROM": "website@example.com",
+    "TURNSTILE_ALLOWED_HOSTNAMES": "example.com"
+  },
+  "env": {
+    "dev": {
+      "vars": {
+        "SITE_BLOCKED": "true",
+        "CONTACT_FROM": "website@example.com",
+        "TURNSTILE_ALLOWED_HOSTNAMES": "dev.example.com"
+      }
+    }
+  }
+}
