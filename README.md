@@ -36,4 +36,4 @@ The default portfolio works without credentials. To accept real enquiries, host 
 
 ## GitHub Pages
 
-The Pages workflow builds the portfolio for `https://wyvenloo.github.io/draumia-website/`. Select **GitHub Actions** under **Settings → Pages → Build and deployment**. A push to `main` then publishes the static export. Local development uses the root path by default.
+The Pages workflow builds the portfolio for [https://wyvenloo.github.io/draumia-website/](https://wyvenloo.github.io/draumia-website/)
